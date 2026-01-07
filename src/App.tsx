@@ -1,24 +1,32 @@
 import React from 'react';
-import logo from './logo.svg';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css';
+import Home from './components/HomePage/Home';
+import Education from './components/HomePage/EducationPage/Education';
+import Certifications from './components/HomePage/CertificationsPage/Certifications';
+import Skills from './components/HomePage/SkillsPage/Skills';
+import Others from './components/OthersPage/Others';
+import Work from './components/WorkPage/Work';
+import Adg from './components/AdgPage/Adg';
+import VorVerse from './components/VoxelVersePage/VorVerse';
+import Ubani from './components/UbaniPage/Ubani';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Router>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/education" element={<Education />} />
+          <Route path="/certifications" element={<Certifications />} />
+          <Route path="/skills" element={<Skills />} />
+          <Route path="/others" element={<Others />} />
+          <Route path="/work" element={<Work />} />
+          <Route path="/adg" element={<Adg />} />
+          <Route path="/voxelverse" element={<VorVerse />} />
+          <Route path="/ubani" element={<Ubani />} />
+        </Routes>
+      </Router>
     </div>
   );
 }

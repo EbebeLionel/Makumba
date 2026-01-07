@@ -1,0 +1,520 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.education-banner {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  overflow: visible;
+  text-align: center;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 25%, #16213e 50%, #0f3460 75%, #533483 100%);
+  background-attachment: fixed;
+  cursor: default;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 25%, #16213e 50%, #0f3460 75%, #533483 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.education-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.2) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(120, 219, 255, 0.08) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Header Section */
+.education-header-section {
+  padding: 50px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  position: relative;
+}
+
+.back-button {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  background: rgba(16, 20, 40, 0.9);
+  border: 2px solid rgba(120, 219, 255, 0.4);
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(20px);
+  box-shadow: 
+    0 8px 25px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  letter-spacing: 0.5px;
+}
+
+.back-button:hover {
+  transform: translateY(-3px) scale(1.05);
+  background: rgba(255, 119, 198, 0.15);
+  border-color: rgba(255, 119, 198, 0.6);
+  color: #ffffff;
+  box-shadow: 
+    0 12px 35px rgba(255, 119, 198, 0.4),
+    0 8px 25px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.back-button:active {
+  transform: translateY(-1px) scale(1.02);
+}
+
+.education-banner .education-header-section h1 {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 12em;
+  line-height: 1em;
+  color: #292525;
+  position: relative;
+  -webkit-text-stroke: 2px #fff;
+  color: transparent;
+  background: linear-gradient(135deg, #ffffff 0%, #78c7ff 50%, #ff77c6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 20px rgba(120, 199, 255, 0.3));
+  animation: textGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes textGlow {
+  from {
+    filter: drop-shadow(0 0 20px rgba(120, 199, 255, 0.3));
+  }
+  to {
+    filter: drop-shadow(0 0 40px rgba(255, 119, 198, 0.4));
+  }
+}
+
+.education-banner .education-header-section h1::after {
+  position: absolute;
+  inset: 0 0 0 0;
+  content: attr(data-content);
+  z-index: 2;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(120, 219, 255, 0.2) 50%, rgba(255, 119, 198, 0.1) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Content Section */
+.education-content-section {
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 2;
+  position: relative;
+  flex: 1;
+}
+
+.university-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.university-name {
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 3.5em;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 4rem;
+  text-shadow: 0 4px 20px rgba(255, 119, 198, 0.4);
+  background: linear-gradient(135deg, #ff77c6 0%, #78c7ff 50%, #ffffff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 2px;
+  animation: universityGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes universityGlow {
+  from {
+    text-shadow: 0 4px 20px rgba(255, 119, 198, 0.4);
+    filter: drop-shadow(0 0 25px rgba(255, 119, 198, 0.3));
+  }
+  to {
+    text-shadow: 0 4px 30px rgba(120, 219, 255, 0.5);
+    filter: drop-shadow(0 0 35px rgba(120, 219, 255, 0.4));
+  }
+}
+
+.programs-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+  gap: 4rem;
+  margin-top: 3rem;
+  padding: 0 2rem;
+}
+
+.program-card {
+  background: rgba(16, 20, 40, 0.8);
+  border: 2px solid rgba(120, 219, 255, 0.3);
+  border-radius: 25px;
+  padding: 3.5rem;
+  backdrop-filter: blur(25px);
+  box-shadow: 
+    0 25px 80px rgba(0, 0, 0, 0.4),
+    inset 0 2px 0 rgba(255, 255, 255, 0.1),
+    0 0 0 1px rgba(120, 219, 255, 0.1);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  transform: translateY(0);
+}
+
+.program-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, #ff77c6 0%, #78c7ff 50%, #533483 100%);
+  border-radius: 25px 25px 0 0;
+}
+
+.program-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255, 119, 198, 0.05) 0%, rgba(120, 219, 255, 0.05) 100%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  border-radius: 25px;
+  pointer-events: none;
+}
+
+.program-card:hover {
+  transform: translateY(-15px) scale(1.02);
+  border-color: rgba(255, 119, 198, 0.6);
+  box-shadow: 
+    0 40px 120px rgba(255, 119, 198, 0.3),
+    0 25px 80px rgba(0, 0, 0, 0.4),
+    inset 0 2px 0 rgba(255, 255, 255, 0.2),
+    0 0 60px rgba(120, 219, 255, 0.4);
+  animation: cardPulse 2s ease-in-out infinite;
+}
+
+.program-card:hover::after {
+  opacity: 1;
+}
+
+@keyframes cardPulse {
+  0%, 100% {
+    box-shadow: 
+      0 40px 120px rgba(255, 119, 198, 0.3),
+      0 25px 80px rgba(0, 0, 0, 0.4),
+      inset 0 2px 0 rgba(255, 255, 255, 0.2),
+      0 0 60px rgba(120, 219, 255, 0.4);
+  }
+  50% {
+    box-shadow: 
+      0 40px 120px rgba(255, 119, 198, 0.4),
+      0 25px 80px rgba(0, 0, 0, 0.4),
+      inset 0 2px 0 rgba(255, 255, 255, 0.3),
+      0 0 80px rgba(120, 219, 255, 0.5);
+  }
+}
+
+.degree-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 2.5em;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 3rem;
+  text-align: center;
+  background: linear-gradient(135deg, #533483 0%, #ff77c6 50%, #78c7ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 1.5px;
+  text-shadow: 0 4px 15px rgba(83, 52, 131, 0.4);
+  position: relative;
+}
+
+.degree-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #ff77c6, #78c7ff);
+  border-radius: 2px;
+  opacity: 0.7;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+  padding: 1rem;
+}
+
+.course-item {
+  background: rgba(16, 20, 40, 0.9);
+  border: 2px solid rgba(120, 219, 255, 0.4);
+  border-radius: 15px;
+  padding: 1.5rem 2rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: rgba(220, 230, 255, 0.95);
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  animation: slideInUp 0.8s ease-out calc(var(--delay)) both;
+  letter-spacing: 0.5px;
+  line-height: 1.4;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.course-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 119, 198, 0.2), transparent);
+  transition: left 0.6s ease;
+}
+
+.course-item::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255, 119, 198, 0.1) 0%, rgba(120, 219, 255, 0.1) 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: 15px;
+}
+
+.course-item:hover {
+  transform: translateY(-8px) scale(1.05);
+  background: rgba(255, 119, 198, 0.15);
+  border-color: rgba(255, 119, 198, 0.8);
+  box-shadow: 
+    0 15px 40px rgba(255, 119, 198, 0.4),
+    0 8px 25px rgba(120, 219, 255, 0.3),
+    inset 0 2px 0 rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  animation: courseGlow 1.5s ease-in-out infinite alternate;
+}
+
+.course-item:hover::before {
+  left: 100%;
+}
+
+.course-item:hover::after {
+  opacity: 1;
+}
+
+@keyframes courseGlow {
+  from {
+    box-shadow: 
+      0 15px 40px rgba(255, 119, 198, 0.4),
+      0 8px 25px rgba(120, 219, 255, 0.3),
+      inset 0 2px 0 rgba(255, 255, 255, 0.3);
+  }
+  to {
+    box-shadow: 
+      0 20px 50px rgba(255, 119, 198, 0.5),
+      0 10px 30px rgba(120, 219, 255, 0.4),
+      inset 0 2px 0 rgba(255, 255, 255, 0.4);
+  }
+}
+
+/* Footer Section */
+.education-footer-section {
+  padding: 50px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  position: relative;
+}
+
+.education-banner .education-footer-section p {
+  font-family: 'Inter', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: center;
+  max-width: 500px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.8;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  letter-spacing: 0.8px;
+  background: linear-gradient(135deg, rgba(120, 219, 255, 0.9) 0%, rgba(255, 119, 198, 0.8) 50%, rgba(255, 255, 255, 0.9) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 3px 10px rgba(120, 219, 255, 0.3));
+  padding: 1rem 2rem;
+}
+
+/* Model Background */
+.education-banner .education-model {
+  background-image: var(--background-image);
+  width: 100%;
+  height: 75%;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background-size: auto 130%;
+  background-repeat: no-repeat;
+  background-position: top center;
+  opacity: 0.3;
+  z-index: 0;
+  filter: brightness(0.6) contrast(1.1);
+}
+
+/* Ambient Background Effects */
+.education-banner::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 100px 100px;
+  pointer-events: none;
+  z-index: 0;
+  animation: gridMove 30s linear infinite;
+}
+
+@keyframes gridMove {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(100px, 100px); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .education-banner .education-header-section h1 {
+    font-size: 8em;
+  }
+  
+  .university-name {
+    font-size: 2.8em;
+    margin-bottom: 3rem;
+    letter-spacing: 1px;
+  }
+  
+  .programs-container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    padding: 0 1rem;
+  }
+  
+  .program-card {
+    padding: 3rem;
+  }
+  
+  .degree-title {
+    font-size: 2em;
+    margin-bottom: 2.5rem;
+    letter-spacing: 1px;
+  }
+  
+  .courses-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    padding: 0.5rem;
+  }
+  
+  .course-item {
+    padding: 1.2rem 1.8rem;
+    font-size: 1rem;
+    letter-spacing: 0.3px;
+  }
+  
+  .education-banner .education-footer-section p {
+    font-size: 1.2rem;
+    max-width: 350px;
+    letter-spacing: 0.5px;
+    padding: 0.8rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .education-banner .education-header-section h1 {
+    font-size: 6em;
+  }
+  
+  .university-name {
+    font-size: 2.2em;
+    letter-spacing: 0.5px;
+  }
+  
+  .degree-title {
+    font-size: 1.8em;
+    letter-spacing: 0.5px;
+  }
+  
+  .education-content-section {
+    padding: 40px 15px;
+  }
+  
+  .program-card {
+    padding: 2.5rem;
+  }
+  
+  .course-item {
+    padding: 1rem 1.5rem;
+    font-size: 0.95rem;
+  }
+  
+  .programs-container {
+    gap: 2.5rem;
+  }
+}
